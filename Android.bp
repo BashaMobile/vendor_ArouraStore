@@ -1,0 +1,21 @@
+// AuroraStore APK
+android_app_import {
+    name: "ArouraStore",
+    apk: "SystemPrebuilts/Aurora/AuroraStore.apk",
+    certificate: "platform",
+    dex_preopt: {
+        enabled: false,
+    },
+    product_specific: true,
+}
+
+// DAVx5 APK
+android_app_import {
+    name: "Davx5",
+    apk: "SystemPrebuilts/Davx5/at.bitfire.davdroid_405070100.apk",
+    certificate: "platform",
+    dex_preopt: {
+        enabled: false,
+    },
+    product_specific: true,
+}
